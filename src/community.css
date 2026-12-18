@@ -1,0 +1,24 @@
+.engagement button{border:0;background:transparent;color:#83968d;font-size:8px;padding:0}.engagement button:hover,.save-button.saved{color:#bb5b66}.auth-modal select{width:100%;padding:12px 13px;border:1px solid #e6e9e4;border-radius:6px;background:#fbfcfa;color:#5d6864;font-size:12px}.auth-switch{border:0;background:transparent;color:#28766d;font-size:13px;margin-top:14px}.toast-notice{position:fixed;z-index:80;left:50%;bottom:26px;transform:translateX(-50%);padding:12px 18px;border-radius:8px;background:#203d38;color:white;font-size:12px;box-shadow:0 10px 35px #10211e30;animation:toast-in .2s ease-out}@keyframes toast-in{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translate(-50%,0)}}
+.card-image{overflow:hidden}.resource-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}.resource-card:hover .resource-cover{transform:scale(1.035)}
+.detail-media{position:relative;min-height:340px;background:#e8ece8;display:flex;flex-direction:column;justify-content:center}
+.detail-image{position:relative;display:flex;align-items:center;justify-content:center;width:100%;flex:1 1 auto;background:#e8ece8}
+.detail-cover{display:block;width:100%;height:100%;min-height:340px;object-fit:contain;background:#e8ece8;transition:filter .28s ease,transform .28s ease}
+.detail-image.is-orig .detail-cover{filter:none;transform:none}
+/* 查看原图按钮：默认只加载缩略图，点了才请求原图（照搬旧站 .lb-orig 的交互与视觉） */
+.detail-orig{position:absolute;top:14px;left:14px;z-index:8;display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(15,20,22,.62);color:#fff;font-size:12.5px;font-weight:600;letter-spacing:.02em;cursor:pointer;backdrop-filter:blur(8px);transition:background .16s ease,box-shadow .16s ease;animation:detail-orig-pop .34s ease}
+.detail-orig:hover{background:rgba(15,20,22,.82)}
+.detail-orig.on{background:#2b8aab;border-color:transparent;box-shadow:0 0 0 3px rgba(43,138,171,.35)}
+.detail-orig.on:hover{filter:brightness(1.08)}
+.detail-orig-tag{font-size:10px;font-weight:700;letter-spacing:.04em;padding:1px 5px;border-radius:6px;background:rgba(255,255,255,.22);margin-left:2px}
+.detail-orig.on .detail-orig-tag{background:rgba(255,255,255,.3)}
+.detail-orig-spin{width:11px;height:11px;border-radius:50%;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;animation:detail-orig-spin .7s linear infinite}
+@keyframes detail-orig-spin{to{transform:rotate(360deg)}}
+@keyframes detail-orig-pop{0%{transform:scale(1)}45%{transform:scale(1.08)}100%{transform:scale(1)}}
+/* 多图缩略条：只渲染缩略图，点击才切图；当前张高亮 */
+.detail-thumbs{display:flex;gap:6px;padding:8px;overflow:auto;background:#fff;align-items:center}
+.detail-thumbs button{border:2px solid transparent;padding:0;background:none;width:48px;height:54px;flex:0 0 auto;overflow:hidden;border-radius:4px;opacity:.72;transition:opacity .16s ease,border-color .16s ease;cursor:pointer}
+.detail-thumbs button:hover{opacity:1}
+.detail-thumbs button.selected{border-color:#1b746c;opacity:1}
+.detail-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.detail-thumbs-more{flex:0 0 auto;padding:0 8px;font-size:13px;color:#6c7a74;white-space:nowrap}
+@media(max-width:720px){.detail-orig{top:10px;left:10px;padding:6px 12px;font-size:12px}.detail-thumbs button{width:42px;height:46px}}.comments-panel{margin-top:22px;border-top:1px solid #edf0eb;padding-top:17px}.comments-panel h3{font-size:13px;color:#354841;margin:0 0 12px}.comments-panel h3 small{color:#95a19a;font-size:10px;margin-left:5px}.comments-panel article{padding:9px 0;border-bottom:1px solid #f0f1ed}.comments-panel article b{font-size:10px;color:#536c60}.comments-panel article p{font-size:13px;line-height:1.7;color:#69756f;margin:5px 0}.comments-panel form{display:grid;gap:8px;margin-top:12px}.comments-panel textarea{resize:vertical;min-height:72px;border:1px solid #e6e9e4;border-radius:6px;padding:10px;font-size:13px}.comments-panel .button{justify-self:end;padding:9px 14px;font-size:10px}@media(max-width:720px){.detail-media{min-height:230px}.detail-cover{min-height:230px}.detail-thumbs button{width:42px;height:46px}}

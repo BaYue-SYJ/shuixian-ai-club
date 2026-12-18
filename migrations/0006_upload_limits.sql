@@ -1,0 +1,6 @@
+-- 上传图片限流：每用户每天最多 20 张
+CREATE TABLE IF NOT EXISTS upload_limits (
+  user_id TEXT PRIMARY KEY NOT NULL REFERENCES user(id) ON DELETE CASCADE,
+  day TEXT NOT NULL,
+  count INTEGER NOT NULL DEFAULT 0
+);
